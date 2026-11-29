@@ -1,132 +1,20 @@
 {
   "outbounds":   [
     {
-      "type": "direct",
-      "tag": "Serverless 1",
-      "finalmask":       {
-        "tcp":         [
-          {
-            "type": "merge",
-            "settings":             {
-              "delayMs": 30,
-              "maxBytes": 16384,
-              "times": 100
-            }
-          },
-          {
-            "type": "fragment",
-            "settings":             {
-              "delays":               [
-                "30"
-              ],
-              "lengths":               [
-                "75"
-              ],
-              "maxSplit": "2",
-              "packets": "1-1"
-            }
-          },
-          {
-            "type": "oob",
-            "settings":             {
-              "bytes":               [
-                0,
-                0
-              ]
-            }
-          }
-        ]
-      }
-    },
-    {
-      "type": "direct",
-      "tag": "Serverless 2",
-      "finalmask":       {
-        "tcp":         [
-          {
-            "type": "merge",
-            "settings":             {
-              "delayMs": 30,
-              "maxBytes": 16384,
-              "times": 100
-            }
-          },
-          {
-            "type": "fragment",
-            "settings":             {
-              "delays":               [
-                "0"
-              ],
-              "lengths":               [
-                "6",
-                "99",
-                "1"
-              ],
-              "maxSplit": "0",
-              "packets": "tlshello"
-            }
-          },
-          {
-            "type": "fragment",
-            "settings":             {
-              "delays":               [
-                "1"
-              ],
-              "lengths":               [
-                "115",
-                "1"
-              ],
-              "maxSplit": "11",
-              "packets": "1-1"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "type": "direct",
-      "tag": "Serverless 3",
-      "finalmask":       {
-        "tcp":         [
-          {
-            "type": "merge",
-            "settings":             {
-              "delayMs": 30,
-              "maxBytes": 16384,
-              "times": 100
-            }
-          },
-          {
-            "type": "fragment",
-            "settings":             {
-              "delays":               [
-                "0"
-              ],
-              "lengths":               [
-                "0",
-                "105",
-                "1"
-              ],
-              "maxSplit": "0",
-              "packets": "tlshello"
-            }
-          },
-          {
-            "type": "fragment",
-            "settings":             {
-              "delays":               [
-                "1"
-              ],
-              "lengths":               [
-                "115",
-                "1"
-              ],
-              "maxSplit": "11",
-              "packets": "1-1"
-            }
-          }
-        ]
-      }
+      "type": "masque",
+      "tag": "https://t.me/ShadowsocksM3",
+      "device":       {
+        "private_key": "MHcCAQEEIKAooQ4ZkgYaX3+IXgWG447lYQGMo61Pe0Vn/4vwP+lfoAoGCCqGSM49AwEHoUQDQgAEVQ0fbrh+CukTFDo85NytQbjybRrOoqMJ+MaWTwXiQPCQ8Y/G/PjoAzQalcuARu8ZjtZyyoErZzsnfSPRzmSZWA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8b21:b5dd:7df0:69a:3663",
+        "endpoint_v4": "162.159.198.252:1701",
+        "endpoint_h2_v4": "162.159.198.252:1701",
+        "id": "d54834fd-1649-4f31-ae1b-d33cd9dac9ee",
+        "license": "X095vPm1-O498dx3U-cZ86Aw13"
+      },
+      "vhttp": "auto",
+      "server_name": "tgju.org"
     }
   ],
   "endpoints":   [
