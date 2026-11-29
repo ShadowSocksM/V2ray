@@ -102,6 +102,21 @@
       },
       "type": "vless",
       "uuid": "64e0e993-d662-43ee-aee2-ff1cedc2d862"
+    },
+    {
+      "type": "http",
+      "tag": "https://t.me/ShadowsocksM5 § 4",
+      "server": "65.109.184.151",
+      "server_port": 8443
+    },
+    {
+      "type": "vless",
+      "tag": "https://t.me/ShadowsocksM6 § 5",
+      "server": "alsu.deev-guard.ir",
+      "server_port": 1289,
+      "uuid": "d1ec39e3-ad7b-4b65-9f65-813696f9a04e",
+      "encryption": "mlkem768x25519plus.native.0rtt.l4vL8o_tMDEuI19vLDJYXFJOvYodTEgF6uK6gqjsDVw",
+      "packet_encoding": "xudp"
     }
   ],
   "endpoints":   [
