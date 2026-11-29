@@ -1,33 +1,4 @@
 {
-  "outbounds": [
-    {
-      "type": "vless",
-      "tag": "ShadowsocksM1",
-      "server": "cdn.weloverkn.ru",
-      "server_port": 443,
-      "uuid": "64e0e993-d662-43ee-aee2-ff1cedc2d862",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.weloverkn.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "alpn": "h2"
-      },
-      "packet_encoding": "xudp"
-    },
-    {
-      "type": "vless",
-      "tag": "ShadowsocksM2",
-      "server": "cdnpl.worldfly.io",
-      "server_port": 443,
-      "uuid": "b432a23a-acff-425c-bf69-70480cd6ed09",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdnpl.worldfly.io",
-        "utls": {
-          "enabled": true,{
   "outbounds":   [
     {
       "type": "vless",
@@ -135,21 +106,4 @@
   ],
   "endpoints":   [
   ]
-}
-          "fingerprint": "firefox"
-        },
-        "alpn": "h2"
-      },
-      "packet_encoding": "xudp"
-    },
-    {
-      "type": "vless",
-      "tag": "ShadowsocksM3",
-      "server": "alsu.deev-guard.ir",
-      "server_port": 1289,
-      "uuid": "d1ec39e3-ad7b-4b65-9f65-813696f9a04e",
-      "packet_encoding": "xudp"
-    }
-  ],
-  "endpoints": []
 }
