@@ -1,122 +1,76 @@
 {
   "outbounds":   [
     {
-      "type": "vless",
-      "tag": "https://t.me/ShadowsocksM1 § 0",
-      "server": "alsu.deev-guard.ir",
-      "server_port": 1289,
-      "uuid": "d1ec39e3-ad7b-4b65-9f65-813696f9a04e",
-      "encryption": "mlkem768x25519plus.native.0rtt.l4vL8o_tMDEuI19vLDJYXFJOvYodTEgF6uK6gqjsDVw",
-      "packet_encoding": "xudp"
+      "type": "shadowsocks",
+      "tag": "https://t.me/ShadowsocksM2 § 0",
+      "server": "195.238.126.20",
+      "server_port": 9068,
+      "method": "aes-256-cfb",
+      "password": "mwgRg9hRq3b4Qnwb"
     },
     {
-      "type": "vless",
-      "tag": "https://t.me/ShadowsocksM2 § 1",
-      "server": "79.174.92.188",
-      "server_port": 555,
-      "uuid": "cfa7fab8-9aef-4291-b4a2-9b0fd464457a",
-      "tls":       {
-        "enabled": true,
-        "server_name": "1.4.8.8",
-        "utls":         {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality":         {
-          "enabled": true,
-          "public_key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
-          "short_id": "db04ce8bdb8900f1"
-        }
-      },
-      "packet_encoding": "xudp"
+      "type": "shadowsocks",
+      "tag": "https://t.me/ShadowsocksM3 § 1",
+      "server": "195.238.126.20",
+      "server_port": 9001,
+      "method": "aes-256-cfb",
+      "password": "UkXRsXvR6buDMG2Y"
     },
     {
-      "type": "vless",
-      "tag": "https://t.me/ShadowsocksM3 § 2",
-      "server": "176.108.245.73",
+      "type": "shadowsocks",
+      "tag": "https://t.me/ShadowsocksM4 § 2",
+      "server": "185.135.86.175",
+      "server_port": 9007,
+      "method": "aes-256-cfb",
+      "password": "kSPmvwdFzGMMW5pY"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "https://t.me/ShadowsocksM5 § 3",
+      "server": "195.238.126.20",
+      "server_port": 9078,
+      "method": "aes-256-cfb",
+      "password": "JCJpbRbQZNw9XFZG"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "https://t.me/ShadowsocksM6 § 4",
+      "server": "217.30.10.44",
+      "server_port": 9062,
+      "method": "aes-256-cfb",
+      "password": "tkhHVxxfM2QErBWe"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "https://t.me/ShadowsocksM7 § 5",
+      "server": "217.30.10.44",
+      "server_port": 9095,
+      "method": "aes-256-cfb",
+      "password": "N7j3pdTYkKmsy8CR"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "https://t.me/ShadowsocksM8 § 6",
+      "server": "217.30.10.44",
+      "server_port": 9042,
+      "method": "aes-256-cfb",
+      "password": "S7KwUu7yBy58S3Ga"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "https://t.me/ShadowsocksM9 § 7",
+      "server": "45.144.164.241",
+      "server_port": 1081,
+      "method": "chacha20-ietf-poly1305",
+      "password": "ilo6o4xrzbcphakg"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "https://t.me/ShadowsocksM10 § 8",
+      "server": "8.215.79.72",
       "server_port": 443,
-      "uuid": "1b7ee703-fa08-4305-8469-ae3e30e61e44",
-      "flow": "xtls-rprx-vision",
-      "tls":       {
-        "enabled": true,
-        "server_name": "pawuk.belka.tv",
-        "utls":         {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality":         {
-          "enabled": true,
-          "public_key": "_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ",
-          "short_id": "a9dc98a7dc87a7dc"
-        }
-      },
-      "packet_encoding": "xudp"
-    },
-    {
-      "packet_encoding": "xudp",
-      "server": "cdn.weloverkn.ru",
-      "server_port": 443,
-      "tag": "https://t.me/ShadowsocksM4 § 3",
-      "tls":       {
-        "alpn": "h2",
-        "enabled": true,
-        "server_name": "cdn.weloverkn.ru",
-        "utls":         {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport":       {
-        "download": null,
-        "headers":         {
-          "Accept": "application/vnd.api+json, application/json, text/plain, */*",
-          "Cache-Control": "no-cache",
-          "Pragma": "no-cache"
-        },
-        "mode": "packet-up",
-        "path": "/content/media/stream",
-        "sc_max_buffered_posts": 64,
-        "sc_max_each_post_bytes": "4096-16384",
-        "sc_min_posts_interval_ms": "1-8",
-        "sc_stream_up_server_secs": "",
-        "seq_key": "offset",
-        "seq_placement": "query",
-        "type": "xhttp",
-        "uplink_data_key": "X-Playback-Token",
-        "uplink_data_placement": "header",
-        "uplink_http_method": "GET",
-        "x_padding_bytes": "48-256",
-        "x_padding_header": "X-Rewrite-URL",
-        "x_padding_key": "q",
-        "x_padding_method": "tokenish",
-        "x_padding_obfs_mode": true,
-        "x_padding_placement": "queryInHeader",
-        "xmux":         {
-          "c_max_reuse_times": "48-128",
-          "h_keep_alive_period": 15,
-          "h_max_request_times": "480-960",
-          "h_max_reusable_secs": "900-2400",
-          "max_concurrency": "12-24",
-          "max_connections": ""
-        }
-      },
-      "type": "vless",
-      "uuid": "64e0e993-d662-43ee-aee2-ff1cedc2d862"
-    },
-    {
-      "type": "http",
-      "tag": "https://t.me/ShadowsocksM5 § 4",
-      "server": "65.109.184.151",
-      "server_port": 8443
-    },
-    {
-      "type": "vless",
-      "tag": "https://t.me/ShadowsocksM6 § 5",
-      "server": "alsu.deev-guard.ir",
-      "server_port": 1289,
-      "uuid": "d1ec39e3-ad7b-4b65-9f65-813696f9a04e",
-      "encryption": "mlkem768x25519plus.native.0rtt.l4vL8o_tMDEuI19vLDJYXFJOvYodTEgF6uK6gqjsDVw",
-      "packet_encoding": "xudp"
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
     }
   ],
   "endpoints":   [
