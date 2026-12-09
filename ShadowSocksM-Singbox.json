@@ -1,15 +1,17 @@
 {
-  "outbounds": [
+  "outbounds":   [
     {
       "type": "anytls",
+      "tag": "ShadowsocksM1",
       "server": "gb011.fjolskylduoryggisverndar.com",
       "server_port": 443,
-      "password": "01a2471c-8430-7592-81d4-f7ae9bfa2a00",
-      "tls": {
+      "tls":       {
         "enabled": true,
         "server_name": "gb011.fjolskylduoryggisverndar.com"
       },
-      "tag": "ShadowsocksM1"
+      "password": "01a2471c-8430-7592-81d4-f7ae9bfa2a00"
     }
+  ],
+  "endpoints":   [
   ]
 }
