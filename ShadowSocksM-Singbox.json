@@ -2,7 +2,7 @@
   "outbounds":   [
     {
       "type": "anytls",
-      "tag": "ShadowsocksM1",
+      "tag": "88 § 0",
       "server": "gb011.fjolskylduoryggisverndar.com",
       "server_port": 443,
       "tls":       {
