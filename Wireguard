@@ -1,4 +1,39 @@
 {
+  "log": {
+    "level": "info"
+  },
+  "experimental": {
+    "cache_file": {
+      "enabled": true,
+      "store_warp_config": true
+    }
+  },
+  "endpoints": [
+    {
+      "type": "warp",
+      "tag": "Sushi-443",
+      "mode": "masque",
+      "server": "162.159.198.8",
+      "server_port": 443,
+      "masque": {
+        "enabled": true,
+        "vhttp": "h2",
+        "server_name": "chat.openai.com",
+        "use_ipv6": false
+      },
+      "mtu": 1280
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "final": "Sushi-MASQUE-H2-162-159-198-8-443"
+  }
+}{
   "outbounds":   [
     {
       "type": "masque",
