@@ -1,110 +1,15 @@
 {
-  "outbounds":   [
+  "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "https://t.me/ShadowsocksM1 § 0",
-      "server": "195.238.126.20",
-      "server_port": 9068,
-      "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "https://t.me/ShadowsocksM2 § 1",
-      "server": "195.238.126.20",
-      "server_port": 9001,
-      "method": "aes-256-cfb",
-      "password": "UkXRsXvR6buDMG2Y"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "https://t.me/ShadowsocksM3 § 2",
-      "server": "185.135.86.175",
-      "server_port": 9007,
-      "method": "aes-256-cfb",
-      "password": "kSPmvwdFzGMMW5pY"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "https://t.me/ShadowsocksM4 § 3",
-      "server": "195.238.126.20",
-      "server_port": 9078,
-      "method": "aes-256-cfb",
-      "password": "JCJpbRbQZNw9XFZG"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "https://t.me/ShadowsocksM5 § 4",
-      "server": "217.30.10.44",
-      "server_port": 9062,
-      "method": "aes-256-cfb",
-      "password": "tkhHVxxfM2QErBWe"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "https://t.me/ShadowsocksM6 § 5",
-      "server": "217.30.10.44",
-      "server_port": 9095,
-      "method": "aes-256-cfb",
-      "password": "N7j3pdTYkKmsy8CR"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "https://t.me/ShadowsocksM7 § 6",
-      "server": "217.30.10.44",
-      "server_port": 9042,
-      "method": "aes-256-cfb",
-      "password": "S7KwUu7yBy58S3Ga"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "https://t.me/ShadowsocksM8 § 7",
-      "server": "45.144.164.241",
-      "server_port": 1081,
-      "method": "chacha20-ietf-poly1305",
-      "password": "ilo6o4xrzbcphakg"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "https://t.me/ShadowsocksM9 § 8",
-      "server": "8.215.79.72",
+      "type": "anytls",
+      "server": "gb011.fjolskylduoryggisverndar.com",
       "server_port": 443,
-      "method": "aes-256-cfb",
-      "password": "amazonskr05"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "https://t.me/ShadowsocksM10 § 9",
-      "server": "18.171.135.30",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
-    },
-    {
-      "type": "vless",
-      "tag": "https://t.me/ShadowsocksM11 § 10",
-      "server": "104.194.145.26",
-      "server_port": 35546,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f",
-      "packet_encoding": "xudp"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "https://t.me/ShadowsocksM12 § 11",
-      "server": "63.177.252.242",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "https://t.me/ShadowsocksM13 § 12",
-      "server": "18.134.229.174",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+      "password": "01a2471c-8430-7592-81d4-f7ae9bfa2a00",
+      "tls": {
+        "enabled": true,
+        "server_name": "gb011.fjolskylduoryggisverndar.com"
+      },
+      "tag": "ShadowsocksM1"
     }
-  ],
-  "endpoints":   [
   ]
 }
