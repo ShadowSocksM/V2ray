@@ -1,39 +1,36 @@
 {
-  "outbounds":   [
-  ],
-  "endpoints":   [
+  "log": {
+    "level": "info"
+  },
+  "experimental": {
+    "cache_file": {
+      "enabled": true,
+      "store_warp_config": true
+    }
+  },
+  "endpoints": [
     {
       "type": "warp",
-      "tag": "Warp-Masque § 0",
-      "unique_identifier": "masque-77cf53feec87",
-      "server": "",
-      "noise":       {
-        "fake_packet":         {
-          "count": "",
-          "size": "",
-          "delay": ""
-        }
-      },
+      "tag": "Sushi-MASQUE-H2-162-159-198-1-443",
       "mode": "masque",
-      "masque":       {
+      "server": "162.159.198.1",
+      "server_port": 443,
+      "masque": {
         "enabled": true,
-        "tls":         {
-          "insecure": true
-        },
-        "udp_keepalive_period": "5s",
         "vhttp": "h2",
-        "server_name": "www.cloudflare.com",
-        "device":         {
-          "private_key": "MHcCAQEEICi09nEfKeu6b7bYfJEzI0K06bG3rIGUOqQ0f3jYwimcoAoGCCqGSM49AwEHoUQDQgAEcNBD6KBodcy4Ecv6oP/COTyjErEAusYkyXAOpvGfyGe0HnMp9CwEVJjnChQ0TKGfVlqexb9JTf7raZQDkcTFNw==",
-          "ipv4": "172.16.0.2",
-          "ipv6": "2606:4700:110:84c5:9a4f:7972:4f8:9789",
-          "endpoint_v4": "162.159.198.111:500"
-        }
+        "server_name": "chat.openai.com",
+        "use_ipv6": false
       },
-      "mtu": 1280,
-      "scanner":       {
-        "enabled": true
-      }
+      "mtu": 1280
     }
-  ]
+  ],
+  "outbounds": [
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "final": "Sushi-MASQUE-H2-162-159-198-1-443"
+  }
 }
