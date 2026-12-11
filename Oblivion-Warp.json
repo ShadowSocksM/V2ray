@@ -11,7 +11,7 @@
   "endpoints": [
     {
       "type": "warp",
-      "tag": "Sushi-MASQUE-H2-162-159-198-1-443",
+      "tag": "Sushi-H2",
       "mode": "masque",
       "server": "162.159.198.1",
       "server_port": 443,
