@@ -1,25 +1,28 @@
 {
-  "outbounds": [
+  "outbounds":   [
     {
-      "type": "anytls",
-      "server": "de004.fjolskylduoryggisverndar.com",
+      "type": "vless",
+      "tag": "LTE/5G § 0",
+      "server": "e3lobcdp.edgecdn.pro",
       "server_port": 443,
-      "password": "01a2471c-8430-7592-81d4-f7ae9bfa2a00",
-      "tls": {
+      "uuid": "cf2bc205-93c8-4243-bbdb-a6509e9ff9a1",
+      "flow": "xtls-rprx-vision",
+      "tls":       {
         "enabled": true,
-        "server_name": "de004.fjolskylduoryggisverndar.com"
+        "server_name": "1e1147c9036e4cbd9894dd6f08fd9574.l7.invalid",
+        "utls":         {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality":         {
+          "enabled": true,
+          "public_key": "D5O4nlmn8d3r2okzJyMjbxeXzsKTrVSuaCEs-Q8e3j0",
+          "short_id": "4d3068f7578dd33d"
+        }
       },
-      "tag": "ShadowsocksM1"
-    },
-    {
-      "type": "http",
-      "server": "154.26.138.236",
-      "server_port": 443,
-      "tls": {
-        "enabled": true,
-        "insecure": true
-      },
-      "tag": "ShadowsocksM2"
+      "packet_encoding": "xudp"
     }
+  ],
+  "endpoints":   [
   ]
 }
