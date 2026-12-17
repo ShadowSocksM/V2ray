@@ -2,7 +2,29 @@
   "outbounds":   [
     {
       "type": "vless",
-      "tag": "LTE/5G § 0",
+      "tag": "2 § 0",
+      "server": "81.94.148.114",
+      "server_port": 443,
+      "uuid": "cf2bc205-93c8-4243-bbdb-a6509e9ff9a1",
+      "flow": "xtls-rprx-vision",
+      "tls":       {
+        "enabled": true,
+        "server_name": "1e1147c9036e4cbd9894dd6f08fd9574.l7.invalid",
+        "utls":         {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality":         {
+          "enabled": true,
+          "public_key": "D5O4nlmn8d3r2okzJyMjbxeXzsKTrVSuaCEs-Q8e3j0",
+          "short_id": "4d3068f7578dd33d"
+        }
+      },
+      "packet_encoding": "xudp"
+    },
+    {
+      "type": "vless",
+      "tag": "LTE/5G § 0 § 1",
       "server": "e3lobcdp.edgecdn.pro",
       "server_port": 443,
       "uuid": "cf2bc205-93c8-4243-bbdb-a6509e9ff9a1",
