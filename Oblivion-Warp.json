@@ -1,54 +1,27 @@
 {
-  "outbounds": [],
-  "endpoints": [
-    {
-      "type": "wireguard",
-      "tag": "WARP-5AD9 (WG IPv6)",
-      "mtu": 1280,
-      "address": [
-        "172.16.0.2/32",
-        "2606:4700:110:8fa6:cffe:4dad:df3d:6039/128"
-      ],
-      "private_key": "MCrcukpRmreY/SHig0Dl05Y91EnUUbR8UiHLvLBZZWc=",
-      "peers": [
-        {
-          "address": "2606:4700:d0::91ca",
-          "port": 2408,
-          "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
-          "allowed_ips": [
-            "0.0.0.0/0",
-            "::/0"
-          ],
-          "persistent_keepalive_interval": 25,
-          "reserved": [
-            29,
-            167,
-            88
-          ]
-        }
-      ]
-    },
+  "outbounds":   [
+  ],
+  "endpoints":   [
     {
       "type": "warp",
-      "tag": "ViP § 0 (MASQUE H2)",
-      "unique_identifier": "masque-1b83539f9417",
-      "mode": "masque",
-      "masque": {
-        "enabled": true,
-        "tls": {
-          "insecure": true
-        },
-        "udp_keepalive_period": "5s",
-        "vhttp": "h2",
-        "server_name": "www.chess.com",
-        "device": {
-          "private_key": "MIGTAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBHkwdwIBAQQglLdf9qI9RkFrxYHSZH9BdcIklxGaaLa/MlCzVUD1yVagCgYIKoZIzj0DAQehRANCAAQOWWIcMf5TNpmnbjZTCG9TgN6Dd5DijfAM/zTpqmV6sl5jJaR3+Wsimvp91j70obre3o/zRbcahHHUsaguec1/",
-          "ipv4": "172.16.0.2",
-          "endpoint_v4": "162.159.198.118:8443"
+      "tag": "Sushi-H2-01 § 0",
+      "unique_identifier": "masque-fe51719ceee7",
+      "server": "",
+      "noise":       {
+        "fake_packet":         {
+          "count": "",
+          "size": "",
+          "delay": ""
         }
       },
+      "mode": "masque",
+      "masque":       {
+        "enabled": true,
+        "vhttp": "h2",
+        "server_name": "cloudflare.com"
+      },
       "mtu": 1280,
-      "scanner": {
+      "scanner":       {
         "enabled": true
       }
     }
