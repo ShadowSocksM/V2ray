@@ -10,6 +10,25 @@
         "enabled": true
       },
       "tag": "ShadowsocksM1"
+    },
+    {
+      "type": "socks",
+      "server": "202.155.99.180",
+      "server_port": 62000,
+      "username": "gebHTLF6",
+      "password": "APJ7RmY9",
+      "tag": "ShadowsocksM2"
+    },
+    {
+      "type": "http",
+      "server": "nl203.freeconnect.link",
+      "server_port": 9251,
+      "username": "freeuser1",
+      "password": "freeuser1",
+      "tls": {
+        "enabled": true
+      },
+      "tag": "ShadowsocksM3"
     }
   ]
 }
