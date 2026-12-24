@@ -2,14 +2,14 @@
   "outbounds": [
     {
       "type": "http",
-      "tag": "Sushi-HTTPS-Taiwan",
-      "server": "twmoon1-cdn-route.couldflare-cdn.com",
-      "server_port": 1443,
-      "username": "mrwdfNTD8M79LCukCieldrqZWqs=",
-      "password": "exaxgqkKkd0TAMrCxeonWg==",
+      "server": "12587198-tcxds0-tdq4vj-1l0qa.fr.oshuawei.com",
+      "server_port": 443,
+      "username": "0720c874-35e8-11ef-aa88-f23c913c8d2b",
+      "password": "0720c874-35e8-11ef-aa88-f23c913c8d2b",
       "tls": {
         "enabled": true
-      }
+      },
+      "tag": "ShadowsocksM1"
     }
   ]
 }
