@@ -1,24 +1,26 @@
 {
-  "outbounds":   [
-  ],
-  "endpoints":   [
+  "log": {
+    "level": "info"
+  },
+  "experimental": {
+    "cache_file": {
+      "enabled": true,
+      "store_warp_config": true,
+      "store_masque_config": true
+    }
+  },
+  "endpoints": [
     {
       "type": "warp",
       "tag": "Sushi-Aether-MIM-H3-162-159-198-1-4500-162-159-199-2-443-outer§hide§",
+      "mode": "masque",
       "server": "162.159.198.1",
       "server_port": 4500,
-      "noise":       {
-        "fake_packet":         {
-          "count": "",
-          "size": "",
-          "delay": ""
-        }
-      },
-      "mode": "masque",
-      "masque":       {
+      "masque": {
         "enabled": true,
         "vhttp": "h3",
         "server_name": "chat.openai.com",
+        "use_ipv6": false,
         "opener": "auto"
       },
       "mtu": 1280
@@ -26,24 +28,21 @@
     {
       "type": "warp",
       "tag": "Sushi-Aether-MIM-H3-162-159-198-1-4500-162-159-199-2-443",
-      "detour": "Sushi-Aether-MIM-H3-162-159-198-1-4500-162-159-199-2-443-outer§hide§",
+      "mode": "masque",
       "server": "162.159.199.2",
       "server_port": 443,
-      "noise":       {
-        "fake_packet":         {
-          "count": "",
-          "size": "",
-          "delay": ""
-        }
-      },
-      "mode": "masque",
-      "masque":       {
+      "detour": "Sushi-Aether-MIM-H3-162-159-198-1-4500-162-159-199-2-443-outer§hide§",
+      "masque": {
         "enabled": true,
         "vhttp": "h3",
         "server_name": "chat.openai.com",
+        "use_ipv6": false,
         "opener": "auto"
       },
       "mtu": 1280
     }
-  ]
+  ],
+  "route": {
+    "final": "Sushi-Aether-MIM-H3-162-159-198-1-4500-162-159-199-2-443"
+  }
 }
