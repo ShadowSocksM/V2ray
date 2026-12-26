@@ -1,0 +1,23 @@
+{
+  "outbounds": [],
+  "endpoints": [
+    {
+      "type": "warp",
+      "tag": "ShadowsocksM-IR&&detour=warp://162.159.195.234:2408?ifp=10-20&ifps=40-100&ifpd=10-200#ShadowsocksM-US § 0",
+      "server": "",
+      "noise": {
+        "fake_packet": {
+          "count": "",
+          "size": "",
+          "delay": ""
+        }
+      },
+      "mode": "auto",
+      "mtu": 1280,
+      "scanner": {
+        "enabled": true,
+        "search_noise": true
+      }
+    }
+  ]
+}
