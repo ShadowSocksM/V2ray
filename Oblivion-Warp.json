@@ -1,41 +1,23 @@
 {
-  "outbounds": [
+  "outbounds":   [
+  ],
+  "endpoints":   [
     {
-      "type": "direct",
-      "tag": "Sushi+OOB",
-      "finalmask": {
-        "tcp": [
-          {
-            "type": "merge",
-            "settings": {
-              "delayMs": 30,
-              "maxBytes": 16384,
-              "times": 100
-            }
-          },
-          {
-            "type": "fragment",
-            "settings": {
-              "delays": [
-                "30"
-              ],
-              "lengths": [
-                "43"
-              ],
-              "maxSplit": "2",
-              "packets": "1-1"
-            }
-          },
-          {
-            "type": "oob",
-            "settings": {
-              "bytes": [
-                0,
-                0
-              ]
-            }
-          }
-        ]
+      "type": "warp",
+      "tag": "Warp#WarpUS § 0",
+      "server": "",
+      "noise":       {
+        "fake_packet":         {
+          "count": "",
+          "size": "",
+          "delay": ""
+        }
+      },
+      "mode": "auto",
+      "mtu": 1280,
+      "scanner":       {
+        "enabled": true,
+        "search_noise": true
       }
     }
   ]
