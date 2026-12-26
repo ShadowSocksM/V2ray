@@ -4,7 +4,7 @@
   "endpoints":   [
     {
       "type": "warp",
-      "tag": "Sushi-43-outer§hide§",
+      "tag": "Sushi-Aether-MIM-H3-162-159-198-1-4500-162-159-199-2-443-outer§hide§",
       "server": "162.159.198.1",
       "server_port": 4500,
       "noise":       {
@@ -25,7 +25,7 @@
     },
     {
       "type": "warp",
-      "tag": "Sushi-2-443",
+      "tag": "Sushi-Aether-MIM-H3-162-159-198-1-4500-162-159-199-2-443",
       "detour": "Sushi-Aether-MIM-H3-162-159-198-1-4500-162-159-199-2-443-outer§hide§",
       "server": "162.159.199.2",
       "server_port": 443,
