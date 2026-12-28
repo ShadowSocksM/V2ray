@@ -1,36 +1,46 @@
 {
-  "log": {
-    "level": "info"
-  },
-  "experimental": {
-    "cache_file": {
-      "enabled": true,
-      "store_warp_config": true
-    }
-  },
-  "endpoints": [
+  "outbounds":   [
+  ],
+  "endpoints":   [
     {
       "type": "warp",
       "tag": "Sushi-MASQUE-H3-162-159-198-2-500",
-      "mode": "masque",
       "server": "162.159.198.2",
       "server_port": 500,
-      "masque": {
+      "noise":       {
+        "fake_packet":         {
+          "count": "",
+          "size": "",
+          "delay": ""
+        }
+      },
+      "mode": "masque",
+      "masque":       {
         "enabled": true,
         "vhttp": "h3",
-        "server_name": "www.chess.com",
-        "use_ipv6": false
+        "server_name": "www.chess.com"
+      },
+      "mtu": 1280
+    },
+    {
+      "type": "warp",
+      "tag": "Sushi-MASQUE-H3-162-159-198-2-443",
+      "server": "162.159.198.2",
+      "server_port": 443,
+      "noise":       {
+        "fake_packet":         {
+          "count": "",
+          "size": "",
+          "delay": ""
+        }
+      },
+      "mode": "masque",
+      "masque":       {
+        "enabled": true,
+        "vhttp": "h3",
+        "server_name": "www.chess.com"
       },
       "mtu": 1280
     }
-  ],
-  "outbounds": [
-    {
-      "type": "direct",
-      "tag": "direct"
-    }
-  ],
-  "route": {
-    "final": "Sushi-MASQUE-H3-162-159-198-2-500"
-  }
+  ]
 }
