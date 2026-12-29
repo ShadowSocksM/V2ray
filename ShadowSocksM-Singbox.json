@@ -1,34 +1,161 @@
 {
-  "outbounds": [
+  "outbounds":   [
     {
-      "type": "http",
-      "server": "12587198-tcxds0-tdq4vj-1l0qa.fr.oshuawei.com",
+      "type": "vless",
+      "tag": "ShadowsocksM1 § 0",
+      "server": "ipv4.zedmodeonfu.cyou",
       "server_port": 443,
-      "username": "0720c874-35e8-11ef-aa88-f23c913c8d2b",
-      "password": "0720c874-35e8-11ef-aa88-f23c913c8d2b",
-      "tls": {
-        "enabled": true
+      "uuid": "4abc0bd1-3eac-4715-b248-c77418a0c8a1",
+      "tls":       {
+        "enabled": true,
+        "server_name": "grok.com",
+        "alpn": "h2",
+        "certificate_sha256": "zW6Di5v+Mcq4s9XIWLDWIj/oTs4jbB/bKBvpPDAuHm4=",
+        "utls":         {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
-      "tag": "ShadowsocksM1"
+      "transport":       {
+        "type": "xhttp",
+        "mode": "packet-up",
+        "host": "agatha.global.ssl.fastly.net",
+        "path": "/ed=2048",
+        "x_padding_bytes": "100-1000",
+        "sc_max_each_post_bytes": "",
+        "sc_min_posts_interval_ms": "",
+        "sc_stream_up_server_secs": "",
+        "xmux":         {
+          "max_concurrency": "",
+          "max_connections": "3-3",
+          "c_max_reuse_times": "",
+          "h_max_request_times": "600-900",
+          "h_max_reusable_secs": "1800-3000",
+          "h_keep_alive_period": 0
+        },
+        "x_padding_key": "x_padding",
+        "x_padding_header": "X-Padding",
+        "x_padding_placement": "queryInHeader",
+        "x_padding_method": "repeat-x",
+        "uplink_http_method": "POST",
+        "session_placement": "path",
+        "seq_placement": "path",
+        "uplink_data_placement": "auto",
+        "uplink_data_key": "X-Data",
+        "uplink_chunk_size": "",
+        "download": null
+      },
+      "packet_encoding": "xudp"
     },
     {
-      "type": "socks",
-      "server": "202.155.99.180",
-      "server_port": 62000,
-      "username": "gebHTLF6",
-      "password": "APJ7RmY9",
-      "tag": "ShadowsocksM2"
+      "type": "vless",
+      "tag": "ShadowsocksM2 § 1",
+      "server": "ipv44.zedmodeonfu.cyou",
+      "server_port": 443,
+      "uuid": "4abc0bd1-3eac-4715-b248-c77418a0c8a1",
+      "tls":       {
+        "enabled": true,
+        "server_name": "grok.com",
+        "alpn": "h2",
+        "certificate_sha256": "zW6Di5v+Mcq4s9XIWLDWIj/oTs4jbB/bKBvpPDAuHm4=",
+        "utls":         {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport":       {
+        "type": "xhttp",
+        "mode": "packet-up",
+        "host": "agnes.global.ssl.fastly.net",
+        "path": "/ed=2048",
+        "x_padding_bytes": "100-1000",
+        "sc_max_each_post_bytes": "",
+        "sc_min_posts_interval_ms": "",
+        "sc_stream_up_server_secs": "",
+        "xmux":         {
+          "max_concurrency": "",
+          "max_connections": "3-3",
+          "c_max_reuse_times": "",
+          "h_max_request_times": "600-900",
+          "h_max_reusable_secs": "1800-3000",
+          "h_keep_alive_period": 0
+        },
+        "x_padding_key": "x_padding",
+        "x_padding_header": "X-Padding",
+        "x_padding_placement": "queryInHeader",
+        "x_padding_method": "repeat-x",
+        "uplink_http_method": "POST",
+        "session_placement": "path",
+        "seq_placement": "path",
+        "uplink_data_placement": "auto",
+        "uplink_data_key": "X-Data",
+        "uplink_chunk_size": "",
+        "download": null
+      },
+      "packet_encoding": "xudp"
     },
     {
-      "type": "http",
-      "server": "nl203.freeconnect.link",
-      "server_port": 9251,
-      "username": "freeuser1",
-      "password": "freeuser1",
-      "tls": {
-        "enabled": true
+      "type": "vless",
+      "tag": "ShadowsocksM3 § 2",
+      "server": "188.114.97.6",
+      "server_port": 2083,
+      "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+      "tls":       {
+        "enabled": true,
+        "server_name": "site.check-looks.space",
+        "alpn": "http/1.1"
       },
-      "tag": "ShadowsocksM3"
+      "transport":       {
+        "type": "ws",
+        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+        "headers":         {
+          "Host": "site.check-looks.space"
+        },
+        "early_data_header_name": "Sec-WebSocket-Protocol"
+      },
+      "packet_encoding": "xudp"
+    },
+    {
+      "type": "vless",
+      "tag": "ShadowsocksM4 § 3",
+      "server": "api.ferrin.uk",
+      "server_port": 443,
+      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
+      "tls":       {
+        "enabled": true,
+        "server_name": "bc28780a.ferrin.uk",
+        "alpn": "h2"
+      },
+      "transport":       {
+        "type": "xhttp",
+        "mode": "auto",
+        "x_padding_bytes": "100-1000",
+        "sc_max_each_post_bytes": "",
+        "sc_min_posts_interval_ms": "",
+        "sc_stream_up_server_secs": "",
+        "xmux":         {
+          "max_concurrency": "",
+          "max_connections": "3-3",
+          "c_max_reuse_times": "",
+          "h_max_request_times": "600-900",
+          "h_max_reusable_secs": "1800-3000",
+          "h_keep_alive_period": 0
+        },
+        "x_padding_key": "x_padding",
+        "x_padding_header": "X-Padding",
+        "x_padding_placement": "queryInHeader",
+        "x_padding_method": "repeat-x",
+        "uplink_http_method": "POST",
+        "session_placement": "path",
+        "seq_placement": "path",
+        "uplink_data_placement": "auto",
+        "uplink_data_key": "X-Data",
+        "uplink_chunk_size": "",
+        "download": null
+      },
+      "packet_encoding": "xudp"
     }
+  ],
+  "endpoints":   [
   ]
 }
