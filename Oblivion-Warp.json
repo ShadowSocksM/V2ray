@@ -1,12 +1,19 @@
 {
   "outbounds":   [
+    {
+      "type": "psiphon",
+      "tag": "psiphon § 0"
+    },
+    {
+      "type": "psiphon",
+      "tag": "WARP+Psiphon § 2"
+    }
   ],
   "endpoints":   [
     {
       "type": "warp",
-      "tag": "Sushi-MASQUE-H3-162-159-198-2-500",
-      "server": "162.159.198.2",
-      "server_port": 500,
+      "tag": "WARP § 1",
+      "server": "",
       "noise":       {
         "fake_packet":         {
           "count": "",
@@ -14,19 +21,18 @@
           "delay": ""
         }
       },
-      "mode": "masque",
-      "masque":       {
+      "mode": "auto",
+      "mtu": 1280,
+      "scanner":       {
         "enabled": true,
-        "vhttp": "h3",
-        "server_name": "www.chess.com"
-      },
-      "mtu": 1280
+        "search_noise": true
+      }
     },
     {
       "type": "warp",
-      "tag": "Sushi-MASQUE-H3-162-159-198-2-443",
-      "server": "162.159.198.2",
-      "server_port": 443,
+      "tag": "WARP § 3",
+      "detour": "WARP+Psiphon § 2",
+      "server": "",
       "noise":       {
         "fake_packet":         {
           "count": "",
@@ -34,13 +40,87 @@
           "delay": ""
         }
       },
-      "mode": "masque",
-      "masque":       {
-        "enabled": true,
-        "vhttp": "h3",
-        "server_name": "www.chess.com"
+      "mode": "auto",
+      "mtu": 1280,
+      "rotate_ports": false
+    },
+    {
+      "type": "warp",
+      "tag": "m4 § 4",
+      "unique_identifier": "A2",
+      "server": "188.114.97.170",
+      "server_port": 894,
+      "noise":       {
+        "fake_packet":         {
+          "enabled": true,
+          "count": "40-80",
+          "size": "40-100",
+          "delay": "4-8",
+          "mode": "m4"
+        }
       },
-      "mtu": 1280
+      "mode": "auto",
+      "mtu": 1280,
+      "scanner":       {
+        "enabled": true,
+        "search_noise": true
+      }
+    },
+    {
+      "type": "warp",
+      "tag": "warp_in_warp § 5",
+      "detour": "m4 § 4",
+      "unique_identifier": "A1",
+      "server": "188.114.97.170",
+      "server_port": 894,
+      "noise":       {
+        "fake_packet":         {
+          "count": "",
+          "size": "",
+          "delay": ""
+        }
+      },
+      "mode": "auto",
+      "mtu": 1280,
+      "rotate_ports": false
+    },
+    {
+      "type": "warp",
+      "tag": "LocalIP § 6",
+      "unique_identifier": "B2",
+      "server": "",
+      "noise":       {
+        "fake_packet":         {
+          "enabled": true,
+          "count": "",
+          "size": "",
+          "delay": "",
+          "mode": "m4"
+        }
+      },
+      "mode": "auto",
+      "mtu": 1280,
+      "scanner":       {
+        "enabled": true,
+        "search_noise": true
+      }
+    },
+    {
+      "type": "warp",
+      "tag": "WarpInWarp✅ § 7",
+      "detour": "LocalIP § 6",
+      "unique_identifier": "B1",
+      "server": "",
+      "noise":       {
+        "fake_packet":         {
+          "count": "",
+          "size": "",
+          "delay": ""
+        }
+      },
+      "mode": "auto",
+      "mtu": 1280,
+      "rotate_ports": false
     }
   ]
 }
